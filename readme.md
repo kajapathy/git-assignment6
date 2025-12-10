@@ -1,0 +1,3 @@
+# Git Assignment 6
+
+This repository is used to practice Git tagging and versioning.
